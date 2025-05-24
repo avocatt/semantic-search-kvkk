@@ -1,0 +1,2 @@
+# This file ensures the src/data_pipeline directory is tracked by Git.
+# Scripts for downloading, cleaning, chunking, and embedding data will go here. 
